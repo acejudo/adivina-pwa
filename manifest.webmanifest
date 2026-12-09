@@ -1,0 +1,18 @@
+{
+  "name": "Zarpitas",
+  "short_name": "Zarpitas",
+  "description": "Adivina cuántos dedos saca el gato con sus zarpitas… y deja que él adivine tu número.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120c33",
+  "theme_color": "#2b1d5c",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
