@@ -11,6 +11,7 @@ Juegas contra el gato por rondas alternas; gana quien llegue antes a 5 puntos (3
 - **Adivinas tú**: el gato saca de 0 a 5 dedos en cada zarpita. Di el total (0–10) en 3 intentos; tras cada fallo te dice «más» o «menos».
 - **Adivina el gato**: eliges un número del 1 al 10 y el gato lo intenta en 3 intentos, enseñándolo con los dedos. Contéstale «más», «menos» o «¡sí!»; si le mientes, se da cuenta.
 - Acertar a la primera vale 2 puntos; si no, 1.
+- En Ajustes eliges la dificultad del gato: **Despistado** (se le olvidan tus pistas), **Normal** o **Listo** (busca con cabeza y aprende qué números sueles elegir). También hay vibración en Android.
 
 ## Instalar en el móvil
 
